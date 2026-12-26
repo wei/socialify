@@ -1,5 +1,11 @@
 # socialify
 
+## 2.26.3
+
+### Patch Changes
+
+- 958da05: Restore image generation by pinning Fontsource to 5.3.1 for WOFF files
+
 ## 2.26.2
 
 ### Patch Changes

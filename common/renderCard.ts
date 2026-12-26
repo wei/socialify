@@ -13,7 +13,8 @@ export async function getFont(
   weight: SatoriOptions['fonts'][0]['weight']
 ): Promise<SatoriOptions['fonts'][0]> {
   const fontSlug = font.replace(/\s/g, '-').toLowerCase()
-  const cdnUrl = `https://unpkg.com/@fontsource/${fontSlug}/files/${fontSlug}-latin-${weight}-normal.woff`
+  // Fontsource v6 dropped WOFF. Pin the font files to keep existing cards stable.
+  const cdnUrl = `https://unpkg.com/@fontsource/${fontSlug}@5.3.1/files/${fontSlug}-latin-${weight}-normal.woff`
 
   return {
     name: font,

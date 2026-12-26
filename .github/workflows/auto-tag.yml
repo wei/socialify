@@ -73,7 +73,8 @@ jobs:
 
           PR_LIST=""
           for pr in $PR_NUMS; do
-            TITLE=$(gh pr view "$pr" --repo "$REPO" --json title --jq .title)
+            # Commit subjects can also reference issues, which are not PRs.
+            TITLE=$(gh pr view "$pr" --repo "$REPO" --json title --jq .title) || continue
             if [ -n "$TITLE" ] && [[ ! "$TITLE" =~ "Bump version" ]]; then
               PR_LIST="${PR_LIST}\n- [#${pr}](https://github.com/${REPO}/pull/${pr}): ${TITLE}"
             fi

@@ -9,7 +9,7 @@ exports[`Header renders 1`] = `
       class="flex-1"
     >
       <a
-        class="btn btn-ghost text-xl text-white font-extrabold"
+        class="btn btn-ghost text-xl text-base-content dark:text-white font-extrabold"
         href="/"
       >
         <svg
@@ -39,19 +39,25 @@ exports[`Header renders 1`] = `
         rel="noopener noreferrer"
         target="_blank"
       >
-        <img
-          alt="Socialify - 💞 Socialify your project. 🌐 Share with the world! | Product Hunt"
-          height="54"
-          src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=271993&theme=dark"
-          width="250"
-        />
+        <picture>
+          <source
+            media="(prefers-color-scheme: dark)"
+            srcset="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=271993&theme=dark"
+          />
+          <img
+            alt="Socialify - 💞 Socialify your project. 🌐 Share with the world! | Product Hunt"
+            height="54"
+            src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=271993&theme=light"
+            width="250"
+          />
+        </picture>
       </a>
       <a
         aria-label="View source on GitHub"
         href="https://github.com/wei/socialify"
       >
         <svg
-          class="github-svg w-16 h-16 scale-125 fill-gray-50 text-base-300"
+          class="github-svg w-16 h-16 scale-125 fill-base-content text-base-100 dark:fill-gray-50 dark:text-base-300"
           viewBox="0 0 250 250"
         >
           <path

@@ -68,6 +68,33 @@ test.describe('Socialify UI:', () => {
     expect(toastImage).toMatchSnapshot()
   })
 
+  test.describe('light color scheme', () => {
+    test.use({ colorScheme: 'light' })
+
+    test('applies the light theme', async ({
+      page,
+    }: {
+      page: Page
+    }): Promise<void> => {
+      await page.goto('/', customPageLoadTimeout)
+      await page.waitForLoadState('networkidle', customPageLoadTimeout)
+
+      const theme = await page.evaluate(() => {
+        const root = getComputedStyle(document.documentElement)
+        const background = getComputedStyle(
+          document.querySelector('.socialify-bg')!
+        )
+        return {
+          colorScheme: root.colorScheme,
+          backgroundImage: background.backgroundImage,
+        }
+      })
+
+      expect(theme.colorScheme).toBe('light')
+      expect(theme.backgroundImage).toContain('rgb(245, 243, 255)')
+    })
+  })
+
   test('shows error when svg data uri input length exceeds the limit', async ({
     page,
   }: {

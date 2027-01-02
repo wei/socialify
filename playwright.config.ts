@@ -47,6 +47,9 @@ export default defineConfig({
     // Base URL to use in actions such as `await page.goto("/")`.
     baseURL: 'http://127.0.0.1:3000',
 
+    // Existing visual regression baselines were captured with the dark theme.
+    colorScheme: 'dark',
+
     // Collect trace when retrying the failed test.
     // See https://playwright.dev/docs/trace-viewer for more.
     trace: 'on-first-retry',

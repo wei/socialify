@@ -33,12 +33,18 @@ const Footer = () => {
         href="https://www.netlify.com"
         target="_blank"
       >
-        <img
-          alt="Deploys by Netlify"
-          src="https://www.netlify.com/v3/img/components/netlify-dark.svg"
-          width={75}
-          height={33}
-        />
+        <picture>
+          <source
+            media="(prefers-color-scheme: dark)"
+            srcSet="https://www.netlify.com/v3/img/components/netlify-dark.svg"
+          />
+          <img
+            alt="Deploys by Netlify"
+            src="https://www.netlify.com/v3/img/components/netlify-light.svg"
+            width={75}
+            height={33}
+          />
+        </picture>
       </Link>
     </footer>
   )

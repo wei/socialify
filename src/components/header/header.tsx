@@ -7,7 +7,7 @@ const Header = () => {
       <nav className="navbar">
         <div className="flex-1">
           <Link
-            className="btn btn-ghost text-xl text-white font-extrabold"
+            className="btn btn-ghost text-xl text-base-content dark:text-white font-extrabold"
             href="/"
           >
             <SiGithub className="w-8 h-8" />
@@ -21,19 +21,25 @@ const Header = () => {
             target="_blank"
             rel="noopener noreferrer"
           >
-            <img
-              src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=271993&theme=dark"
-              alt="Socialify - 💞 Socialify your project. 🌐 Share with the world! | Product Hunt"
-              width="250"
-              height="54"
-            />
+            <picture>
+              <source
+                media="(prefers-color-scheme: dark)"
+                srcSet="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=271993&theme=dark"
+              />
+              <img
+                src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=271993&theme=light"
+                alt="Socialify - 💞 Socialify your project. 🌐 Share with the world! | Product Hunt"
+                width="250"
+                height="54"
+              />
+            </picture>
           </Link>
           <Link
             href="https://github.com/wei/socialify"
             aria-label="View source on GitHub"
           >
             <svg
-              className="github-svg w-16 h-16 scale-125 fill-gray-50 text-base-300"
+              className="github-svg w-16 h-16 scale-125 fill-base-content text-base-100 dark:fill-gray-50 dark:text-base-300"
               viewBox="0 0 250 250"
             >
               <path d="M0,0 L115,115 L130,115 L142,142 L250,250 L250,0 Z"></path>

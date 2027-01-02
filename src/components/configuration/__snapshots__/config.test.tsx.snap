@@ -542,7 +542,7 @@ exports[`Config > Component Rendering > renders with correct styling consistency
 
 exports[`Config > Component Rendering > renders with correct styling consistency (snapshot) > config-card-component 1`] = `
 <div
-  class="card w-96 max-w-[90vw] bg-neutral text-primary-content shadow-xl py-1 px-3"
+  class="card w-96 max-w-[90vw] bg-neutral text-neutral-content dark:text-primary-content shadow-xl py-1 px-3"
 >
   <div
     class="card-body"
@@ -1086,7 +1086,7 @@ exports[`Config > Component Rendering > renders with correct styling consistency
 
 exports[`Config > Component Rendering > renders with correct styling consistency (snapshot) > config-complete-component 1`] = `
 <div
-  class="card w-96 max-w-[90vw] bg-neutral text-primary-content shadow-xl py-1 px-3"
+  class="card w-96 max-w-[90vw] bg-neutral text-neutral-content dark:text-primary-content shadow-xl py-1 px-3"
 >
   <div
     class="card-body"

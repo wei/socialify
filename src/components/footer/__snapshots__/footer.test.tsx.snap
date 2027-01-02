@@ -39,12 +39,18 @@ exports[`Footer renders 1`] = `
     href="https://www.netlify.com"
     target="_blank"
   >
-    <img
-      alt="Deploys by Netlify"
-      height="33"
-      src="https://www.netlify.com/v3/img/components/netlify-dark.svg"
-      width="75"
-    />
+    <picture>
+      <source
+        media="(prefers-color-scheme: dark)"
+        srcset="https://www.netlify.com/v3/img/components/netlify-dark.svg"
+      />
+      <img
+        alt="Deploys by Netlify"
+        height="33"
+        src="https://www.netlify.com/v3/img/components/netlify-light.svg"
+        width="75"
+      />
+    </picture>
   </a>
 </footer>
 `;
